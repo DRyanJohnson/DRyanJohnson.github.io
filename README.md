@@ -259,7 +259,7 @@
       <a href="https://tackytac.itch.io" target="_blank">itch.io</a>
       <a href="https://github.com/DRyanJohnson" target="_blank">github</a>
       <a href="https://www.linkedin.com/in/dryanjohnson/" target="_blank">linkedin</a>
-      <a href="./DJohnson.Resume.2026.pdf" target="_blank">resume.pdf</a>
+      <a href="./DRJohnson.Resume.2026%20(2).pdf" target="_blank">resume.pdf</a>
       <a href="mailto:DRyanJohnson@outlook.com">DRyanJohnson@outlook.com</a>
     </nav>
 
@@ -292,7 +292,7 @@
         <h3>Never Made It</h3>
         <span class="meta">C# / Unity 6 &bull; Krita 2D Art &bull; UWT Fall 2026 Game Jam</span>
         <p>
-          A 17-scene visual novel built solo in Unity 6 using C# launguage for a campus game jam. I structured branching dialogue with serializable <code>StoryBeat</code> and <code>ChoiceOption</code> classes using <code>enum</code> condition checks and state effects, tracked player strikes and inventory across scenes in a static <code>GameState</code> class, and used coroutines for typewriter text alongside custom 1920&times;1080 Krita art.
+          A 17-scene visual novel built solo in Unity 6 using C# language for a campus game jam. I structured branching dialogue with serializable <code>StoryBeat</code> and <code>ChoiceOption</code> classes using <code>enum</code> condition checks and state effects, tracked player strikes and inventory across scenes in a static <code>GameState</code> class, and used coroutines for typewriter text alongside custom 1920&times;1080 Krita art.
         </p>
         <div class="links">
           <a href="https://tackytac.itch.io/never-made-it" target="_blank">Play on itch.io</a>
@@ -352,6 +352,11 @@
           <a href="https://github.com/DRyanJohnson/Game-code/tree/main/FoxDescend" target="_blank">View Code on GitHub</a>
         </div>
       </div>
+    </article>
+
+  </main>
+
+</div>
     </article>
 
   </main>
